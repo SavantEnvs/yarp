@@ -1,0 +1,10 @@
+NAME_SERVER register /foo tcp 127.0.0.1 10010
+NAME_SERVER query /foo
+NAME_SERVER set /foo offers tcp udp
+NAME_SERVER get /foo offers
+NAME_SERVER check /foo accepts udp
+NAME_SERVER route /foo /foo
+NAME_SERVER list
+NAME_SERVER match /f
+NAME_SERVER unregister /foo
+NAME_SERVER gc

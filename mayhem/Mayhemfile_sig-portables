@@ -1,0 +1,11 @@
+project: savantenvs/yarp
+target: sig-portables
+
+cmds:
+  - cmd: /mayhem/fuzz_sig_portables
+    libfuzzer: true
+    timeout: 5
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/sig-portables/testsuite

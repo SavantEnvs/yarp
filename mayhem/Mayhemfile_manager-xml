@@ -1,0 +1,11 @@
+project: savantenvs/yarp
+target: manager-xml
+
+cmds:
+  - cmd: /mayhem/fuzz_manager_xml
+    libfuzzer: true
+    timeout: 5
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/manager-xml/testsuite

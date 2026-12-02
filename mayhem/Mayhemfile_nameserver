@@ -1,0 +1,11 @@
+project: savantenvs/yarp
+target: nameserver
+
+cmds:
+  - cmd: /mayhem/fuzz_nameserver
+    libfuzzer: true
+    timeout: 5
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/nameserver/testsuite

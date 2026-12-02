@@ -1,0 +1,11 @@
+project: savantenvs/yarp
+target: imagefile
+
+cmds:
+  - cmd: /mayhem/fuzz_imagefile
+    libfuzzer: true
+    timeout: 5
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/imagefile/testsuite

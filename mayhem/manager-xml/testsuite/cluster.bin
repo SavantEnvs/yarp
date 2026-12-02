@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<cluster name="mycluster" user="icub">
+  <nameserver namespace="/root" node="node1" ssh-options=""/>
+  <node name="node1" display="true" ssh-options="-X"> node1 </node>
+  <node name="node2"> node2 </node>
+</cluster>

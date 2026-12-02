@@ -1,0 +1,5 @@
+NAME_SERVER bot list
+NAME_SERVER bot version
+NAME_SERVER bot query /bar
+NAME_SERVER announce /bar 1
+NAME_SERVER help

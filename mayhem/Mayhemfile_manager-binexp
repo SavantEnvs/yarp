@@ -1,0 +1,11 @@
+project: savantenvs/yarp
+target: manager-binexp
+
+cmds:
+  - cmd: /mayhem/fuzz_manager_binexp
+    libfuzzer: true
+    timeout: 5
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/manager-binexp/testsuite

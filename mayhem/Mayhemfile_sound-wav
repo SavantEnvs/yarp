@@ -1,0 +1,11 @@
+project: savantenvs/yarp
+target: sound-wav
+
+cmds:
+  - cmd: /mayhem/fuzz_sound_wav
+    libfuzzer: true
+    timeout: 5
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/sound-wav/testsuite

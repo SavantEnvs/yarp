@@ -1,0 +1,1 @@
+/out/port : /a/in & (/b/in | ~/c/in)
